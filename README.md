@@ -2,7 +2,7 @@
 
 Proyecto basado en un caso de estudio de una empresa de venta y distribución de productos de tecnología, mobiliario y material de escritorio, con múltiples centros de distribución en el país.
 
-El trabajo se realizó sobre un Data Warehouse (DW) **ya estructurado**; mi tarea fue construir el Dashboard en Power BI Desktop a partir de ese DW.
+La fuente de datos estuvo compuesta por 9 archivos .xlsx, estructurados bajo un esquema en estrella. Mi tarea fue construir el Dashboard en Power BI Desktop a partir de esos datos.
 
 ## Dashboard
 
@@ -31,7 +31,7 @@ El trabajo se realizó sobre un Data Warehouse (DW) **ya estructurado**; mi tare
 
 ## Modelo de datos
 
-El DW estaba estructurado bajo un esquema en estrella: una tabla de hechos central y 9 dimensiones.
+Los datos estaban estructurados bajo un esquema en estrella: una tabla de hechos de ventas (con Fecha Venta y Fecha_Envio, de donde surge la dimensión Tiempo) y 8 dimensiones.
 
 ![Modelo de datos: tabla de hechos Programación y sus dimensiones](images/data-model.png)
 
